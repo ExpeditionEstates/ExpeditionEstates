@@ -167,7 +167,7 @@ public class Rx2PostObjectApiTest extends ApplicationTestCase<Application> {
 
     }
 
-    public void testObjectPostListRequest() throws InterruptedException {
+    public void testObjectListPostRequest() throws InterruptedException {
 
         server.enqueue(new MockResponse().setBody("[{\"firstName\":\"Amit\", \"lastName\":\"Shekhar\"}]"));
 
