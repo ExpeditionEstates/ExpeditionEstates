@@ -36,6 +36,10 @@ public final class GsonParserFactory extends Parser.Factory {
 
     private final Gson gson;
 
+    public GsonParserFactory() {
+        this.gson = new Gson();
+    }
+
     public GsonParserFactory(Gson gson) {
         this.gson = gson;
     }
